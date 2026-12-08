@@ -1,1 +1,29 @@
+# TryHackMe – Nmap Live Host Discovery
 
+Platform: TryHackMe  
+Category: Cybersecurity / Network Reconnaissance  
+Status: Completed
+ What I Learned
+
+- Understanding host discovery.
+- Identifying live hosts on a network.
+- Understanding ARP requests and replies.
+- Learning how ICMP discovery works.
+- Introduction to Nmap scanning techniques.
+
+# Tools Used
+
+- Nmap
+- Linux Terminal
+
+ Key Takeaways
+
+Host discovery is the process of identifying which devices are active on a network.
+
+Nmap helps security professionals discover live hosts and understand their network environment.
+
+#Practical Experience
+
+Completed hands-on exercises in TryHackMe's Nmap Live Host Discovery room.
+
+**Next Goal:** Learn Nmap port scanning and service detection.
