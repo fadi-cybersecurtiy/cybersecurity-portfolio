@@ -5,7 +5,7 @@
 
 - Issuing Platform: Sa7ee7
 - Certificate Type: Certificate of Achievement
-- Course: Nmap Scanning
+- Course: Nmap Course
 - Date: April 2, 2024
 
 ### Skills and Knowledge
